@@ -1,25 +1,28 @@
 # InvoiceCreator
 
-InvoiceCreator is a free browser-based invoice generator.
-
-Purpose:
-Create a professional PDF invoice without an account, signup or stored invoice data.
-
-Core workflow:
-1. Choose the type of work.
-2. Enter business, client and invoice details.
-3. Add line items, tax, discount and payment details.
-4. Optionally add a logo and accent colour.
-5. Preview the invoice.
-6. Download a PDF.
-
-Privacy:
-Invoice details and logos are processed locally in the user's browser.
-
-Official pages:
-https://invoicecreator.co.za/
-https://invoicecreator.co.za/how-it-works.html
-https://invoicecreator.co.za/about.html
-https://invoicecreator.co.za/privacy.html
-https://invoicecreator.co.za/terms.html
-https://invoicecreator.co.za/contact.html
+- [Free Invoice Generator South Africa](https://invoicecreator.co.za/)
+- [Free invoice generator for South Africa](https://invoicecreator.co.za/invoice-generator-south-africa/)
+- [VAT invoice generator for South Africa](https://invoicecreator.co.za/vat-invoice-generator/)
+- [Free freelance invoice generator](https://invoicecreator.co.za/freelance-invoice-generator/)
+- [Contractor invoices for labour and materials](https://invoicecreator.co.za/contractor-invoice-generator/)
+- [Small business invoices and monthly checks](https://invoicecreator.co.za/small-business-invoice-generator/)
+- [Make a professional invoice for a business client](https://invoicecreator.co.za/professional-invoice-generator/)
+- [How to use the free invoice creator](https://invoicecreator.co.za/how-it-works.html)
+- [Free quotation generator for South Africa](https://invoicecreator.co.za/quotation-generator/)
+- [Free payment receipt generator](https://invoicecreator.co.za/receipt-generator/)
+- [Pro forma invoice generator](https://invoicecreator.co.za/pro-forma-invoice/)
+- [Credit notes for issued invoices](https://invoicecreator.co.za/credit-note-generator/)
+- [Photography invoice template for client shoots](https://invoicecreator.co.za/photography-invoice-template/)
+- [Musician invoice template for live performances](https://invoicecreator.co.za/musician-invoice-template/)
+- [How to create your first invoice](https://invoicecreator.co.za/how-to-create-an-invoice/)
+- [How to write a quotation for a job](https://invoicecreator.co.za/how-to-write-a-quotation/)
+- [South African invoice requirements and VAT](https://invoicecreator.co.za/south-african-invoice-requirements/)
+- [Invoice or quotation? Which document to send](https://invoicecreator.co.za/invoice-vs-quotation/)
+- [How to follow up on an overdue invoice](https://invoicecreator.co.za/overdue-invoice-reminder/)
+- [Invoice help, PDF downloads and draft recovery](https://invoicecreator.co.za/help/)
+- [About our South African invoice creator](https://invoicecreator.co.za/about.html)
+- [Privacy and local invoice storage](https://invoicecreator.co.za/privacy.html)
+- [Terms of use for InvoiceCreator Free](https://invoicecreator.co.za/terms.html)
+- [Invoice support and contact details](https://invoicecreator.co.za/contact.html)
+- [What’s included in Free](https://invoicecreator.co.za/pricing/)
+- [Invoice templates for South Africa](https://invoicecreator.co.za/invoice-templates/)

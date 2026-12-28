@@ -1,17 +1,1 @@
-{
-  "name": "InvoiceCreator",
-  "short_name": "InvoiceCreator",
-  "description": "Create professional PDF invoices privately in your browser.",
-  "start_url": "/",
-  "scope": "/",
-  "display": "standalone",
-  "background_color": "#f7f5f1",
-  "theme_color": "#111714",
-  "icons": [
-    {
-      "src": "/favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
-    }
-  ]
-}
+{"name":"InvoiceCreator South Africa","short_name":"InvoiceCreator","description":"Create invoices and quotes on this device.","start_url":"/app/","scope":"/","display":"standalone","theme_color":"#103f32","background_color":"#f9faf6","icons":[{"src":"/icon-192.png","type":"image/png","sizes":"192x192"},{"src":"/icon-512.png","type":"image/png","sizes":"512x512"}]}
